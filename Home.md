@@ -1,7 +1,4 @@
 Welcome to the Pokemon Game wiki! </br>
-Collaberators: </br>
-* Lior Breitman: 212733257 </br>
-* Talia Seada: 211551601 </br>
 
 This is the fifth assignment in our OOP course </br>
 In this assignment we got a server to run, and from it, we got some pokemon and agents </br>
